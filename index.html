@@ -3,15 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>부산대학교 학생총회 인원 집계</title>
-<meta name="claude:search" content="학생총회 성사를 위한 참여 인원 집계 페이지. 최소 충족 인원 대비 현재 서명 인원과 달성률을 큰 원형 게이지로 보여 주고 오프라인과 온라인 서명 인원을 나눠 표시한다. 하단에 온라인 서명 구글폼으로 가는 버튼이 있다. 모바일 화면용 정족수 현황판.">
+<title>부산대학교 학생총회 안내</title>
+<meta name="claude:search" content="학생총회 소집 요건 충족 후 개최 일정과 장소, 안건, 유의사항을 알리는 모바일 안내 페이지. 개회까지 남은 시간을 카운트다운으로 보여 주고 개의에 필요한 출석 인원을 크게 표시한다. 행사 공지 페이지.">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#f6f5f2,#1b1b19);--ink:light-dark(#14213d,#f4f1e6);--soft:light-dark(#5e6372,#bdb8a8);--card:light-dark(#fff,#262523);--cink:light-dark(#14213d,#f4f1e6);--cmute:light-dark(#5e6372,#bdb8a8);--line:light-dark(#e9e7e2,#363531);--off:#2f7bff;--on:#ffc93c;--track:light-dark(#e3e1db,#363531);--tint:light-dark(#eeede9,#2c2b28);--hi:light-dark(#1f5fd6,#ffc93c)}
+:root{color-scheme:light dark;--bg:light-dark(#f6f5f2,#1b1b19);--ink:light-dark(#14213d,#f4f1e6);--soft:light-dark(#5e6372,#bdb8a8);--card:light-dark(#fff,#262523);--line:light-dark(#e9e7e2,#363531);--navy:#0b1f4d;--sky:#cfe3ff;--hi:light-dark(#1f5fd6,#8fb8ff);--ok:light-dark(#1f7a4d,#6fd3a0);--okbg:light-dark(#e6f4ec,#1d3329)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Pretendard,-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
 main{max-width:440px;margin:0 auto;padding:28px 20px 40px}
+section{margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px}
+.card h2{margin:0 0 12px;font-size:17px;font-weight:800}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
@@ -20,102 +23,101 @@ main{max-width:440px;margin:0 auto;padding:28px 20px 40px}
 
 <style>
 header p{margin:0;font-size:15px;font-weight:600;color:var(--soft)}
-header h1{margin:4px 0 0;font-size:34px;line-height:1.1;font-weight:800;letter-spacing:-.02em}
-header .note{margin-top:12px;padding:10px 14px;border-radius:12px;background:var(--card);border:1px solid var(--line);color:var(--ink);font-size:15px;font-weight:700}
-.stamp{display:inline-block;margin-top:12px;padding:5px 12px;border-radius:99px;background:var(--tint);font-size:14px;font-weight:600}
+header h1{margin:4px 0 0;font-size:32px;line-height:1.15;font-weight:800;letter-spacing:-.02em;word-break:keep-all}
+.ok{display:inline-flex;align-items:center;gap:6px;margin-top:14px;padding:7px 14px;border-radius:99px;background:var(--okbg);color:var(--ok);font-size:15px;font-weight:800}
+.ok svg{width:16px;height:16px}
 </style>
 <header>
-  <p>부산대학교</p>
-  <h1>학생총회 인원 집계</h1>
-  <span class="stamp">12월 19일 16:30 기준</span>
-  <p class="note" role="note">※ 실시간으로 집계되는 통계가 아닙니다.</p>
+  <p>대법원장 탄핵소추안 가결 규탄</p>
+  <h1>부산대학교 민족효원 학생총회</h1>
+  <span class="ok"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8.5l3.2 3L13 4.5"/></svg>소집 요건 충족 · 개최 예정</span>
 </header>
 
 <style>
-.cta{margin-top:22px;padding:18px;border-radius:20px;background:var(--card);box-shadow:0 2px 10px rgba(0,0,0,.06);text-align:center}
-.cta h2{margin:0;font-size:21px;font-weight:800}
-.cta p{margin:6px 0 16px;color:var(--soft);font-size:15px}
-.btn{display:flex;align-items:center;justify-content:center;gap:8px;min-height:56px;border-radius:16px;background:var(--on);color:#1a1400;font-size:18px;font-weight:800;text-decoration:none}
-.btn:focus-visible,.copy:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
-.link{display:flex;align-items:center;gap:8px;margin-top:12px;padding:10px 12px;border-radius:12px;background:var(--tint);font-size:14px}
-.link code{flex:1;text-align:left;overflow-wrap:anywhere;font-family:inherit}
-.copy{flex:none;min-height:36px;padding:0 14px;border:0;border-radius:10px;background:#0b3a82;color:#fff;font:700 14px Pretendard,sans-serif;cursor:pointer}
+.count{margin-top:22px;background:var(--navy);color:#fff;border-radius:24px;padding:26px 22px;text-align:center}
+.count small{display:block;font-size:15px;font-weight:600;color:var(--sky)}
+.count b{display:block;margin:6px 0 2px;font-size:72px;line-height:1;font-weight:800;letter-spacing:-.03em}
+.count .left{font-size:18px;font-weight:700}
+.count .when{margin:16px 0 0;padding-top:16px;border-top:1px solid rgba(255,255,255,.18);font-size:17px;font-weight:700}
+.count .where{margin:4px 0 0;font-size:15px;color:var(--sky)}
 </style>
-<section class="cta">
-  <h2>아직 서명 안 하셨나요?</h2>
-  <p>온라인으로 1분이면 참여할 수 있어요</p>
-  <a class="btn" href="https://forms.gle/ZofH87qXrvcU3bBD6" target="_blank" rel="noopener">온라인 서명하러 가기 →</a>
-  <div class="link">
-    <code>https://forms.gle/ZofH87qXrvcU3bBD6</code>
-    <button class="copy" id="copy" type="button">링크 복사</button>
-  </div>
+<section class="count" aria-label="개회까지 남은 시간">
+  <small id="cLabel">개회까지</small>
+  <b id="cDay">D-2</b>
+  <div class="left" id="cLeft">12월 21일(월) 18:00 개회</div>
+  <p class="when">2026년 12월 21일(월) 18:00~</p>
+  <p class="where">시월광장 넉넉한 터</p>
 </section>
 
 <style>
-.gauge{position:relative;width:min(300px,82vw);aspect-ratio:1;margin:28px auto 8px;border-radius:50%;
-  background:conic-gradient(var(--off) 0 55.77%,var(--on) 55.77% 94.91%,var(--track) 94.91% 100%)}
-.gauge::after{content:"";position:absolute;inset:22px;border-radius:50%;background:var(--bg)}
-.gin{position:absolute;inset:0;z-index:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
-.gin small{font-size:14px;font-weight:600;color:var(--soft)}
-.gin b{font-size:64px;line-height:1;font-weight:800;letter-spacing:-.03em;margin:6px 0 4px}
-.gin span{font-size:16px;font-weight:600;color:var(--soft)}
-.pct{text-align:center;font-size:20px;font-weight:700;margin:14px 0 0}
-.pct em{font-style:normal;color:var(--hi)}
+.quorum{display:flex;align-items:center;gap:16px}
+.quorum .n{flex:none;text-align:center}
+.quorum .n small{display:block;font-size:13px;font-weight:700;color:var(--soft)}
+.quorum .n b{display:block;font-size:34px;line-height:1.1;font-weight:800;color:var(--hi);letter-spacing:-.02em}
+.quorum p{margin:0;font-size:15px;font-weight:600;word-break:keep-all}
+.quorum p strong{font-weight:800}
 </style>
-<section aria-label="달성 현황">
-  <div class="gauge" role="img" aria-label="최소 충족 인원 1,022명 중 970명 서명, 94.9퍼센트">
-    <div class="gin">
-      <small>현재 서명</small>
-      <b>970</b>
-      <span>/ 1,022명</span>
-    </div>
-  </div>
-  <p class="pct">달성률 <em>94.9%</em> · 앞으로 <em>52명</em></p>
+<section class="card quorum" aria-label="개의 및 의결 요건">
+  <div class="n"><small>개의 요건</small><b>3,164명</b></div>
+  <p><strong>회원 3,164명 이상의 출석</strong>으로 개의하며 출석 회원 과반수의 찬성으로 의결해요.</p>
 </section>
 
 <style>
-.card{margin-top:28px;background:var(--card);color:var(--cink);border-radius:20px;padding:20px}
-.card h2{margin:0 0 14px;font-size:17px;font-weight:700}
-.bar{display:flex;height:14px;border-radius:99px;overflow:hidden;background:var(--line)}
-.bar i{display:block;height:100%}
-.rows{margin:16px 0 0;padding:0;list-style:none}
-.rows li{display:flex;align-items:center;gap:10px;padding:12px 0;border-top:1px solid var(--line);font-size:16px}
-.rows li:first-child{border-top:0}
-.dot{width:12px;height:12px;border-radius:50%;flex:none}
-.rows span{flex:1}
-.rows b{font-size:20px;font-weight:800}
-.rows li.goal b,.rows li.left b{font-size:17px;font-weight:700}
-.rows li.left b{color:#e5484d}
+.info dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 16px;font-size:16px}
+.info dt{font-weight:800;color:var(--hi)}
+.info dd{margin:0;font-weight:600}
+.agenda ol{margin:0;padding:0;list-style:none;counter-reset:a}
+.agenda li{counter-increment:a;display:flex;gap:12px;padding:12px 0;border-top:1px solid var(--line);font-size:16px;font-weight:600;word-break:keep-all}
+.agenda li:first-child{border-top:0;padding-top:2px}
+.agenda li::before{content:counter(a);flex:none;width:26px;height:26px;border-radius:50%;background:var(--navy);color:#fff;font-size:14px;font-weight:800;display:grid;place-items:center}
+.notes ul{margin:0;padding-left:20px}
+.notes li{margin:6px 0;font-size:15px;font-weight:600;word-break:keep-all}
+.notes mark{background:var(--sky);color:#0b1f4d;padding:0 3px;border-radius:4px}
 </style>
-<section class="card" aria-label="서명 내역">
-  <h2>서명 내역</h2>
-  <div class="bar" aria-hidden="true">
-    <i style="width:55.77%;background:var(--off)"></i>
-    <i style="width:39.14%;background:var(--on)"></i>
-  </div>
-  <ul class="rows">
-    <li><i class="dot" style="background:var(--off)"></i><span>오프라인 서명</span><b>570명</b></li>
-    <li><i class="dot" style="background:var(--on)"></i><span>온라인 서명</span><b>400명</b></li>
-    <li class="goal"><i class="dot" style="background:var(--line)"></i><span>최소 충족 인원</span><b>1,022명</b></li>
-    <li class="left"><i class="dot" style="background:#e5484d"></i><span>남은 인원</span><b>52명</b></li>
+<section class="card info" aria-label="일시와 장소">
+  <h2>일시 · 장소</h2>
+  <dl>
+    <dt>일시</dt><dd>2026년 12월 21일(월) 18:00~</dd>
+    <dt>장소</dt><dd>시월광장 넉넉한 터</dd>
+  </dl>
+</section>
+
+<section class="card agenda" aria-label="안건">
+  <h2>안건</h2>
+  <ol>
+    <li>대법원장 탄핵소추안 가결에 대한 규탄 결의에 관한 건</li>
+    <li>안건 1 의결 결과에 따른 후속 대응 일체 중앙운영위원회 위임에 관한 건</li>
+  </ol>
+</section>
+
+<section class="card notes" aria-label="유의사항">
+  <h2>유의사항</h2>
+  <ul>
+    <li>모든 참석 회원은 부산대학교 학사과정 재적생임을 증명하기 위한 <mark>학생증을 지참</mark>해 주시기 바랍니다.</li>
+    <li>개의 및 의결 요건: <mark>회원 3,164명 이상의 출석</mark>으로 개의하며, 출석 회원 과반수의 찬성으로 의결</li>
   </ul>
 </section>
 
-
 <style>
-footer{margin-top:28px;text-align:center;font-size:13px;color:var(--soft)}
+footer{margin-top:24px;text-align:center;font-size:13px;color:var(--soft)}
 </style>
-<footer>오프라인 570명 + 온라인 400명 = 970명 · 12/19 16:30 집계</footer>
+<footer>내용 출처: 부산대학교 총학생회 학생총회 공고</footer>
 </main>
 
 <script>
 {
-  const b=document.getElementById('copy');
-  b.addEventListener('click',async()=>{
-    try{await navigator.clipboard.writeText('https://forms.gle/ZofH87qXrvcU3bBD6');b.textContent='복사됨'}
-    catch(e){b.textContent='길게 눌러 복사'}
-    setTimeout(()=>b.textContent='링크 복사',1800);
-  });
+  const T=Date.UTC(2026,11,21,9,0,0); // 2026-12-21 18:00 KST
+  const lab=document.getElementById('cLabel'),day=document.getElementById('cDay'),left=document.getElementById('cLeft');
+  const kst=n=>Math.floor((n+9*36e5)/864e5);
+  const tick=()=>{
+    const now=Date.now(),d=T-now;
+    if(d<=0){lab.textContent='학생총회';day.textContent='개회';left.textContent='12월 21일(월) 18:00부터 진행';return}
+    const dd=Math.floor(d/864e5),h=Math.floor(d%864e5/36e5),m=Math.floor(d%36e5/6e4);
+    const dn=kst(T)-kst(now);
+    day.textContent=dn>0?'D-'+dn:'D-DAY';
+    left.textContent=(dd?dd+'일 ':'')+h+'시간 '+m+'분 남음';
+  };
+  tick();setInterval(tick,30000);
 }
 </script>
 </body>
