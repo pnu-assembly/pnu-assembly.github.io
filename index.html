@@ -67,9 +67,13 @@ header h1{margin:4px 0 0;font-size:32px;line-height:1.15;font-weight:800;letter-
 .info dt{font-weight:800;color:var(--hi)}
 .info dd{margin:0;font-weight:600}
 .agenda ol{margin:0;padding:0;list-style:none;counter-reset:a}
-.agenda li{counter-increment:a;display:flex;gap:12px;padding:12px 0;border-top:1px solid var(--line);font-size:16px;font-weight:600;word-break:keep-all}
+.agenda{padding:18px 16px 16px}
+.agenda h2{margin-bottom:8px}
+.agenda li{counter-increment:a;display:flex;align-items:flex-start;gap:10px;padding:9px 0;border-top:1px solid var(--line);font-size:16px;font-weight:600;letter-spacing:-.02em;word-break:keep-all}
 .agenda li:first-child{border-top:0;padding-top:2px}
-.agenda li::before{content:counter(a);flex:none;width:26px;height:26px;border-radius:50%;background:var(--sky);color:var(--navy);font-size:14px;font-weight:800;display:grid;place-items:center}
+.agenda li:last-child{padding-bottom:0}
+.agenda li.one span{white-space:nowrap}
+.agenda li::before{content:counter(a);flex:none;width:22px;height:22px;margin-top:1px;border-radius:50%;background:var(--sky);color:var(--navy);font-size:13px;font-weight:800;letter-spacing:0;display:grid;place-items:center}
 .notes ul{margin:0;padding-left:20px}
 .notes li{margin:8px 0;font-size:15px;line-height:1.7;font-weight:600;word-break:keep-all}
 .notes mark{background:var(--sky);color:var(--navy);padding:1px 4px;border-radius:4px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
@@ -85,7 +89,7 @@ header h1{margin:4px 0 0;font-size:32px;line-height:1.15;font-weight:800;letter-
 <section class="card agenda" aria-label="안건">
   <h2>안건</h2>
   <ol>
-    <li>대법원장 탄핵소추안 가결에 대한 규탄 결의에 관한 건</li>
+    <li class="one"><span>대법원장 탄핵소추안 가결에 대한 규탄 결의에 관한 건</span></li>
     <li>안건 1 의결 결과에 따른 후속 대응 일체 중앙운영위원회 위임에 관한 건</li>
   </ol>
 </section>
@@ -130,7 +134,7 @@ header h1{margin:4px 0 0;font-size:32px;line-height:1.15;font-weight:800;letter-
 </section>
 
 <section class="card pack" aria-label="준비물">
-  <h2>준비물!</h2>
+  <h2>준비물</h2>
   <ul>
     <li class="must">학생증<small>필수</small></li>
     <li>장갑</li>
@@ -164,6 +168,17 @@ footer{margin-top:24px;text-align:center;font-size:14px;color:var(--soft)}
     left.textContent=(dd?dd+'일 ':'')+h+'시간 '+m+'분 남음';
   };
   tick();setInterval(tick,30000);
+}
+{
+  const sp=document.querySelector('.agenda .one span');
+  const fit=()=>{
+    let ls=-.02,fs=16;
+    const ol=sp.closest('ol');const set=()=>{sp.style.letterSpacing=ls.toFixed(2)+'em';ol.style.fontSize=fs+'px';for(const li of ol.children)li.style.fontSize=fs+'px'};
+    set();
+    const max=()=>sp.parentElement.clientWidth-32;
+    while(sp.scrollWidth>max()&&fs>12){if(ls>-.06){ls-=.01}else{fs-=.5}set()}
+  };
+  fit();addEventListener('resize',fit);document.fonts&&document.fonts.ready.then(fit);
 }
 </script>
 </body>
