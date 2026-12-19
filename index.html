@@ -7,7 +7,7 @@
 <meta name="claude:search" content="학생총회 소집 요건 충족 후 개최 일정과 장소, 안건, 유의사항을 알리는 모바일 안내 페이지. 개회까지 남은 시간을 카운트다운으로 보여 주고 개의에 필요한 출석 인원을 크게 표시한다. 행사 공지 페이지.">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css">
 <style>
-:root,:root[data-theme]{color-scheme:dark;--bg:#02133f;--ink:#fff;--soft:#a9b8d6;--card:#0a2257;--line:#1d3672;--navy:#02133f;--sky:#b7d1e4;--hi:#b7d1e4;--ok:#8fe0b3;--okbg:rgba(111,211,160,.16)}
+:root,:root[data-theme]{color-scheme:dark;--bg:#02133f;--ink:#fff;--soft:#c6d3ea;--card:#0a2257;--line:#1d3672;--navy:#02133f;--sky:#b7d1e4;--hi:#b7d1e4;--ok:#8fe0b3;--okbg:rgba(111,211,160,.16)}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Pretendard,-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
 main{max-width:440px;margin:0 auto;padding:28px 20px 40px}
@@ -21,7 +21,7 @@ section{margin-top:16px}
 <main>
 
 <style>
-header p{margin:0;font-size:15px;font-weight:600;color:var(--soft)}
+header p{margin:0;font-size:16px;font-weight:700;color:var(--sky)}
 header h1{margin:4px 0 0;font-size:32px;line-height:1.15;font-weight:800;letter-spacing:-.02em;word-break:keep-all}
 .ok{display:inline-flex;align-items:center;gap:6px;margin-top:14px;padding:7px 14px;border-radius:99px;background:var(--okbg);color:var(--ok);font-size:15px;font-weight:800}
 .ok svg{width:16px;height:16px}
@@ -34,11 +34,11 @@ header h1{margin:4px 0 0;font-size:32px;line-height:1.15;font-weight:800;letter-
 
 <style>
 .count{margin-top:22px;background:var(--sky);color:var(--navy);border-radius:24px;padding:26px 22px;text-align:center}
-.count small{display:block;font-size:15px;font-weight:700;color:#2b4c7e}
+.count small{display:block;font-size:15px;font-weight:700;color:#1a3766}
 .count b{display:block;margin:6px 0 2px;font-size:72px;line-height:1;font-weight:800;letter-spacing:-.03em}
 .count .left{font-size:18px;font-weight:700}
 .count .when{margin:16px 0 0;padding-top:16px;border-top:1px solid rgba(2,19,63,.18);font-size:17px;font-weight:700}
-.count .where{margin:4px 0 0;font-size:15px;font-weight:600;color:#2b4c7e}
+.count .where{margin:4px 0 0;font-size:16px;font-weight:700;color:#1a3766}
 </style>
 <section class="count" aria-label="개회까지 남은 시간">
   <small id="cLabel">개회까지</small>
@@ -51,7 +51,7 @@ header h1{margin:4px 0 0;font-size:32px;line-height:1.15;font-weight:800;letter-
 <style>
 .quorum{display:flex;align-items:center;gap:16px}
 .quorum .n{flex:none;text-align:center}
-.quorum .n small{display:block;font-size:13px;font-weight:700;color:var(--soft)}
+.quorum .n small{display:block;font-size:14px;font-weight:700;color:var(--soft)}
 .quorum .n b{display:block;font-size:34px;line-height:1.1;font-weight:800;color:var(--hi);letter-spacing:-.02em}
 .quorum p{margin:0;font-size:15px;font-weight:600;word-break:keep-all}
 .quorum p strong{font-weight:800}
@@ -70,8 +70,8 @@ header h1{margin:4px 0 0;font-size:32px;line-height:1.15;font-weight:800;letter-
 .agenda li:first-child{border-top:0;padding-top:2px}
 .agenda li::before{content:counter(a);flex:none;width:26px;height:26px;border-radius:50%;background:var(--sky);color:var(--navy);font-size:14px;font-weight:800;display:grid;place-items:center}
 .notes ul{margin:0;padding-left:20px}
-.notes li{margin:6px 0;font-size:15px;font-weight:600;word-break:keep-all}
-.notes mark{background:var(--sky);color:var(--navy);padding:0 3px;border-radius:4px}
+.notes li{margin:8px 0;font-size:15px;line-height:1.7;font-weight:600;word-break:keep-all}
+.notes mark{background:var(--sky);color:var(--navy);padding:1px 4px;border-radius:4px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 </style>
 <section class="card info" aria-label="일시와 장소">
   <h2>일시 · 장소</h2>
@@ -98,7 +98,7 @@ header h1{margin:4px 0 0;font-size:32px;line-height:1.15;font-weight:800;letter-
 </section>
 
 <style>
-footer{margin-top:24px;text-align:center;font-size:13px;color:var(--soft)}
+footer{margin-top:24px;text-align:center;font-size:14px;color:var(--soft)}
 </style>
 <footer>내용 출처: 부산대학교 총학생회 학생총회 공고</footer>
 </main>
