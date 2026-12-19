@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>부산대학교 학생총회 안내</title>
-<meta name="claude:search" content="학생총회 소집 요건 충족 후 개최 일정과 장소, 안건, 유의사항을 알리는 모바일 안내 페이지. 개회까지 남은 시간을 카운트다운으로 보여 주고 개의에 필요한 출석 인원을 크게 표시한다. 행사 공지 페이지.">
+<meta name="claude:search" content="학생총회 소집 요건 충족 후 개최 일정과 장소, 안건, 유의사항을 알리는 모바일 안내 페이지. 개회까지 남은 시간을 카운트다운으로 보여 주고 당일 날씨 예보와 준비물 목록을 싣고 개의에 필요한 출석 인원을 크게 표시한다. 행사 공지 페이지.">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css">
 <style>
 :root,:root[data-theme]{color-scheme:dark;--bg:#02133f;--ink:#fff;--soft:#c6d3ea;--card:#0a2257;--line:#1d3672;--navy:#02133f;--sky:#b7d1e4;--hi:#b7d1e4;--ok:#8fe0b3;--okbg:rgba(111,211,160,.16)}
@@ -33,12 +33,12 @@ header h1{margin:4px 0 0;font-size:32px;line-height:1.15;font-weight:800;letter-
 </header>
 
 <style>
-.count{margin-top:22px;background:var(--sky);color:var(--navy);border-radius:24px;padding:26px 22px;text-align:center}
-.count small{display:block;font-size:15px;font-weight:700;color:#1a3766}
+.count{margin-top:22px;background:#1f4a9e;color:#fff;border-radius:24px;padding:26px 22px;text-align:center}
+.count small{display:block;font-size:15px;font-weight:700;color:#fff}
 .count b{display:block;margin:6px 0 2px;font-size:72px;line-height:1;font-weight:800;letter-spacing:-.03em}
 .count .left{font-size:18px;font-weight:700}
-.count .when{margin:16px 0 0;padding-top:16px;border-top:1px solid rgba(2,19,63,.18);font-size:17px;font-weight:700}
-.count .where{margin:4px 0 0;font-size:16px;font-weight:700;color:#1a3766}
+.count .when{margin:16px 0 0;padding-top:16px;border-top:1px solid rgba(255,255,255,.25);font-size:17px;font-weight:700}
+.count .where{margin:4px 0 0;font-size:16px;font-weight:700;color:#fff}
 </style>
 <section class="count" aria-label="개회까지 남은 시간">
   <small id="cLabel">개회까지</small>
@@ -46,6 +46,55 @@ header h1{margin:4px 0 0;font-size:32px;line-height:1.15;font-weight:800;letter-
   <div class="left" id="cLeft">12월 21일(월) 18:00 개회</div>
   <p class="when">2026년 12월 21일(월) 18:00~</p>
   <p class="where">시월광장 넉넉한 터</p>
+</section>
+
+
+<style>
+.wx .top{display:flex;align-items:center;gap:14px}
+.wx .ic{flex:none;width:52px;height:52px}
+.wx .sum b{display:block;font-size:22px;font-weight:800;line-height:1.2}
+.wx .sum span{font-size:15px;font-weight:600;color:var(--soft)}
+.wx dl{margin:16px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.wx dl div{background:rgba(255,255,255,.06);border-radius:12px;padding:10px 12px}
+.wx dt{font-size:13px;font-weight:700;color:var(--soft)}
+.wx dd{margin:2px 0 0;font-size:18px;font-weight:800}
+.wx .rain{margin:12px 0 0;font-size:15px;font-weight:600;word-break:keep-all}
+.wx .src{margin:10px 0 0;font-size:13px;color:var(--soft);word-break:keep-all}
+.wx .src a{color:var(--sky)}
+.pack ul{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.pack li{display:flex;align-items:center;gap:8px;min-height:44px;padding:8px 12px;border-radius:12px;background:rgba(255,255,255,.06);font-size:16px;font-weight:700}
+.pack li::before{content:"";flex:none;width:8px;height:8px;border-radius:50%;background:var(--sky)}
+.pack li.must{grid-column:1/-1;background:var(--sky);color:var(--navy)}
+.pack li.must::before{background:var(--navy)}
+.pack li.must small{margin-left:auto;font-size:13px;font-weight:800}
+</style>
+<section class="card wx" aria-label="당일 날씨">
+  <h2>당일 날씨 · 12월 21일(월)</h2>
+  <div class="top">
+    <svg class="ic" viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="11" fill="#ffd166"/><g stroke="#ffd166" stroke-width="3" stroke-linecap="round"><path d="M26 5v6M26 41v6M5 26h6M41 26h6M11 11l4 4M37 37l4 4M41 11l-4 4M15 37l-4 4"/></g></svg>
+    <div class="sum"><b>오후 맑음</b><span>오전엔 비, 오후부터 갬</span></div>
+  </div>
+  <dl>
+    <div><dt>최저 / 최고기온</dt><dd>3℃ / 9℃</dd></div>
+    <div><dt>오후 강수확률</dt><dd>0%</dd></div>
+  </dl>
+  <p class="rain">아침(06~09시)까지 부산 곳에 따라 비 또는 눈이 예보돼 있어요. 바닥이 젖어 있을 수 있어요.</p>
+  <p class="src">출처: <a href="https://www.weather.go.kr/w/weather/forecast/short-term.do?stnId=159" target="_blank" rel="noopener">기상청 날씨누리</a> 단기예보(12.19.(토) 23:00 발표, 부산 금정구 기준). 예보는 바뀔 수 있어요.</p>
+</section>
+
+<section class="card pack" aria-label="준비물">
+  <h2>준비물!</h2>
+  <ul>
+    <li class="must">학생증<small>필수</small></li>
+    <li>장갑</li>
+    <li>핫팩</li>
+    <li>방석</li>
+    <li>마스크</li>
+    <li>수면양말</li>
+    <li>보조배터리</li>
+    <li>담요</li>
+    <li>따뜻한 물</li>
+  </ul>
 </section>
 
 <style>
