@@ -50,54 +50,6 @@ header h1{margin:4px 0 0;font-size:32px;line-height:1.15;font-weight:800;letter-
 
 
 <style>
-.wx .top{display:flex;align-items:center;gap:14px}
-.wx .ic{flex:none;width:52px;height:52px}
-.wx .sum b{display:block;font-size:22px;font-weight:800;line-height:1.2}
-.wx .sum span{font-size:15px;font-weight:600;color:var(--soft)}
-.wx dl{margin:16px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-.wx dl div{background:rgba(255,255,255,.06);border-radius:12px;padding:10px 12px}
-.wx dt{font-size:13px;font-weight:700;color:var(--soft)}
-.wx dd{margin:2px 0 0;font-size:18px;font-weight:800}
-.wx .rain{margin:12px 0 0;font-size:15px;font-weight:600;word-break:keep-all}
-.wx .src{margin:10px 0 0;font-size:13px;color:var(--soft);word-break:keep-all}
-.wx .src a{color:var(--sky)}
-.pack ul{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
-.pack li{display:flex;align-items:center;gap:8px;min-height:44px;padding:8px 12px;border-radius:12px;background:rgba(255,255,255,.06);font-size:16px;font-weight:700}
-.pack li::before{content:"";flex:none;width:8px;height:8px;border-radius:50%;background:var(--sky)}
-.pack li.must{grid-column:1/-1;background:var(--sky);color:var(--navy)}
-.pack li.must::before{background:var(--navy)}
-.pack li.must small{margin-left:auto;font-size:13px;font-weight:800}
-</style>
-<section class="card wx" aria-label="당일 날씨">
-  <h2>당일 날씨 · 12월 21일(월)</h2>
-  <div class="top">
-    <svg class="ic" viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="11" fill="#ffd166"/><g stroke="#ffd166" stroke-width="3" stroke-linecap="round"><path d="M26 5v6M26 41v6M5 26h6M41 26h6M11 11l4 4M37 37l4 4M41 11l-4 4M15 37l-4 4"/></g></svg>
-    <div class="sum"><b>오후 맑음</b><span>오전엔 비, 오후부터 갬</span></div>
-  </div>
-  <dl>
-    <div><dt>최저 / 최고기온</dt><dd>3℃ / 9℃</dd></div>
-    <div><dt>오후 강수확률</dt><dd>0%</dd></div>
-  </dl>
-  <p class="rain">아침(06~09시)까지 부산 곳에 따라 비 또는 눈이 예보돼 있어요. 바닥이 젖어 있을 수 있어요.</p>
-  <p class="src">출처: <a href="https://www.weather.go.kr/w/weather/forecast/short-term.do?stnId=159" target="_blank" rel="noopener">기상청 날씨누리</a> 단기예보(12.19.(토) 23:00 발표, 부산 금정구 기준). 예보는 바뀔 수 있어요.</p>
-</section>
-
-<section class="card pack" aria-label="준비물">
-  <h2>준비물!</h2>
-  <ul>
-    <li class="must">학생증<small>필수</small></li>
-    <li>장갑</li>
-    <li>핫팩</li>
-    <li>방석</li>
-    <li>마스크</li>
-    <li>수면양말</li>
-    <li>보조배터리</li>
-    <li>담요</li>
-    <li>따뜻한 물</li>
-  </ul>
-</section>
-
-<style>
 .quorum{display:flex;align-items:center;gap:16px}
 .quorum .n{flex:none;text-align:center}
 .quorum .n small{display:block;font-size:14px;font-weight:700;color:var(--soft)}
@@ -143,6 +95,52 @@ header h1{margin:4px 0 0;font-size:32px;line-height:1.15;font-weight:800;letter-
   <ul>
     <li>모든 참석 회원은 부산대학교 학사과정 재적생임을 증명하기 위한 <mark>학생증을 지참</mark>해 주시기 바랍니다.</li>
     <li>개의 및 의결 요건: <mark>회원 3,164명 이상의 출석</mark>으로 개의하며, 출석 회원 과반수의 찬성으로 의결</li>
+  </ul>
+</section>
+
+<style>
+.wx .top{display:flex;align-items:center;gap:14px}
+.wx .ic{flex:none;width:52px;height:52px}
+.wx .sum b{display:block;font-size:22px;font-weight:800;line-height:1.2}
+.wx .sum span{font-size:15px;font-weight:600;color:var(--soft)}
+.wx dl{margin:16px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.wx dl div{background:rgba(255,255,255,.06);border-radius:12px;padding:10px 12px}
+.wx dt{font-size:13px;font-weight:700;color:var(--soft)}
+.wx dd{margin:2px 0 0;font-size:18px;font-weight:800}
+.wx .src{margin:12px 0 0;font-size:13px;color:var(--soft);word-break:keep-all}
+.wx .src a{color:var(--sky)}
+.pack ul{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.pack li{display:flex;align-items:center;gap:8px;min-height:44px;padding:8px 12px;border-radius:12px;background:rgba(255,255,255,.06);font-size:16px;font-weight:700}
+.pack li::before{content:"";flex:none;width:8px;height:8px;border-radius:50%;background:var(--sky)}
+.pack li.must{grid-column:1/-1;background:var(--sky);color:var(--navy)}
+.pack li.must::before{background:var(--navy)}
+.pack li.must small{margin-left:auto;font-size:13px;font-weight:800}
+</style>
+<section class="card wx" aria-label="당일 날씨">
+  <h2>당일 날씨 · 12월 21일(월)</h2>
+  <div class="top">
+    <svg class="ic" viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="11" fill="#ffd166"/><g stroke="#ffd166" stroke-width="3" stroke-linecap="round"><path d="M26 5v6M26 41v6M5 26h6M41 26h6M11 11l4 4M37 37l4 4M41 11l-4 4M15 37l-4 4"/></g></svg>
+    <div class="sum"><b>오후 맑음</b><span>오전엔 비, 오후부터 갬</span></div>
+  </div>
+  <dl>
+    <div><dt>최저 / 최고기온</dt><dd>3℃ / 9℃</dd></div>
+    <div><dt>오후 강수확률</dt><dd>0%</dd></div>
+  </dl>
+  <p class="src">출처: <a href="https://www.weather.go.kr/w/weather/forecast/short-term.do?stnId=159" target="_blank" rel="noopener">기상청 날씨누리</a> 단기예보(12.19.(토) 23:00 발표, 부산 금정구 기준). 예보는 바뀔 수 있어요.</p>
+</section>
+
+<section class="card pack" aria-label="준비물">
+  <h2>준비물!</h2>
+  <ul>
+    <li class="must">학생증<small>필수</small></li>
+    <li>장갑</li>
+    <li>핫팩</li>
+    <li>방석</li>
+    <li>마스크</li>
+    <li>수면양말</li>
+    <li>보조배터리</li>
+    <li>담요</li>
+    <li>따뜻한 물</li>
   </ul>
 </section>
 
