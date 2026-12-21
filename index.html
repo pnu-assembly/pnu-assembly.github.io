@@ -33,6 +33,22 @@ header h1{margin:4px 0 0;font-size:32px;line-height:1.15;font-weight:800;letter-
 </header>
 
 <style>
+.live{margin-top:22px;display:flex;align-items:center;gap:14px;padding:16px 18px;border-radius:20px;background:#c8262d;color:#fff;text-decoration:none}
+.live:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.live .dot{flex:none;width:14px;height:14px;border-radius:50%;background:#fff;animation:blink 1.4s ease-in-out infinite}
+@keyframes blink{50%{opacity:.25}}
+.live div{flex:1;min-width:0}
+.live b{display:block;font-size:19px;font-weight:800;line-height:1.3}
+.live span{font-size:14px;font-weight:600;opacity:.9}
+.live svg{flex:none;width:22px;height:22px}
+</style>
+<a class="live" href="https://www.youtube.com/live/gAjn5LM64sk" target="_blank" rel="noopener">
+  <i class="dot" aria-hidden="true"></i>
+  <div><b>채널PNU 라이브 보기</b><span>학생총회 생중계 · 유튜브</span></div>
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
+</a>
+
+<style>
 .count{margin-top:22px;background:#1f4a9e;color:#fff;border-radius:24px;padding:26px 22px;text-align:center}
 .count small{display:block;font-size:15px;font-weight:700;color:#fff}
 .count b{display:block;margin:6px 0 2px;font-size:72px;line-height:1;font-weight:800;letter-spacing:-.03em}
