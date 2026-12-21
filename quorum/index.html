@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>부산대학교 학생총회 정족수 집계</title>
+<meta name="claude:search" content="학생총회 개의 정족수 대비 출석 인원을 가로 막대와 시각별 인원 추이 막대로 보여 주는 모바일 집계 현황 페이지. 달성률과 남은 인원, 생중계 링크가 있다. 정족수 현황판.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css">
+<style>
+:root,:root[data-theme]{color-scheme:dark;--bg:#02133f;--ink:#fff;--soft:#c6d3ea;--card:#0a2257;--line:#1d3672;--sky:#b7d1e4;--hi:#ffd166}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Pretendard,-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+main{max-width:440px;margin:0 auto;padding:28px 20px 40px}
+section{margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px}
+.card h2{margin:0 0 12px;font-size:17px;font-weight:800}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+
+<style>
+header p{margin:0;font-size:16px;font-weight:700;color:var(--sky)}
+header h1{margin:4px 0 0;font-size:32px;line-height:1.15;font-weight:800;letter-spacing:-.02em;word-break:keep-all}
+.stamp{display:inline-block;margin-top:12px;padding:5px 12px;border-radius:99px;background:rgba(255,255,255,.1);font-size:14px;font-weight:700}
+.note{margin:10px 0 0;padding:10px 14px;border-radius:12px;background:var(--card);border:1px solid var(--line);font-size:15px;font-weight:700}
+</style>
+<header>
+  <p>부산대학교 민족효원 학생총회</p>
+  <h1>정족수 집계 현황</h1>
+  <span class="stamp">12월 21일 19:20 기준</span>
+  <p class="note">※ 실시간으로 집계되는 통계가 아닙니다.</p>
+</header>
+
+<style>
+.prog{margin-top:24px}
+.prog .now{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.prog .now b{font-size:64px;line-height:1;font-weight:800;letter-spacing:-.03em}
+.prog .now span{font-size:20px;font-weight:700;color:var(--soft)}
+.prog .track{position:relative;height:28px;margin-top:16px;border-radius:99px;background:rgba(255,255,255,.12);overflow:hidden}
+.prog .track i{display:block;height:100%;border-radius:99px;background:var(--sky)}
+.prog .scale{display:flex;justify-content:space-between;margin-top:6px;font-size:13px;font-weight:700;color:var(--soft)}
+.prog .pct{margin:14px 0 0;font-size:19px;font-weight:700}
+.prog .pct em{font-style:normal;color:var(--hi)}
+</style>
+<section class="prog" aria-label="달성 현황">
+  <div class="now"><b>1,010</b><span>/ 3,164명 출석</span></div>
+  <div class="track" role="img" aria-label="정족수 3,164명 중 1,010명 출석, 31.9퍼센트"><i style="width:31.92%"></i></div>
+  <div class="scale"><span>0</span><span>정족수 3,164명</span></div>
+  <p class="pct">달성률 <em>31.9%</em> · 앞으로 <em>2,154명</em></p>
+</section>
+
+<style>
+.live{margin-top:22px;display:flex;align-items:center;gap:14px;padding:16px 18px;border-radius:20px;background:#c8262d;color:#fff;text-decoration:none}
+.live:focus-visible,.home:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.live .dot{flex:none;width:14px;height:14px;border-radius:50%;background:#fff;animation:blink 1.4s ease-in-out infinite}
+@keyframes blink{50%{opacity:.25}}
+.live div{flex:1}
+.live b{display:block;font-size:18px;font-weight:800;line-height:1.3}
+.live span{font-size:14px;font-weight:600;opacity:.9}
+</style>
+<a class="live" href="https://www.youtube.com/live/gAjn5LM64sk" target="_blank" rel="noopener">
+  <i class="dot" aria-hidden="true"></i>
+  <div><b>채널PNU 라이브 보기</b><span>학생총회 생중계 · 유튜브</span></div>
+</a>
+
+<style>
+.trend ul{margin:0;padding:0;list-style:none}
+.trend li{display:grid;grid-template-columns:48px minmax(0,1fr) 64px;align-items:center;gap:10px;padding:7px 0;font-size:15px}
+.trend .t{font-weight:700;color:var(--soft)}
+.trend .bar{height:14px;border-radius:99px;background:rgba(255,255,255,.1);overflow:hidden}
+.trend .bar i{display:block;height:100%;border-radius:99px;background:var(--sky)}
+.trend li:last-child .bar i{background:var(--hi)}
+.trend b{text-align:right;font-weight:800}
+.trend .cap{margin:10px 0 0;font-size:13px;color:var(--soft)}
+</style>
+<section class="card trend" aria-label="시각별 출석 인원">
+  <h2>시각별 출석 인원</h2>
+  <ul><li><span class="t">18:20</span><span class="bar"><i style="width:7.11%"></i></span><b>225</b></li><li><span class="t">18:30</span><span class="bar"><i style="width:14.06%"></i></span><b>445</b></li><li><span class="t">18:40</span><span class="bar"><i style="width:20.07%"></i></span><b>635</b></li><li><span class="t">18:55</span><span class="bar"><i style="width:25.51%"></i></span><b>807</b></li><li><span class="t">19:00</span><span class="bar"><i style="width:25.98%"></i></span><b>822</b></li><li><span class="t">19:10</span><span class="bar"><i style="width:27.50%"></i></span><b>870</b></li><li><span class="t">19:20</span><span class="bar"><i style="width:31.92%"></i></span><b>1,010</b></li></ul>
+  <p class="cap">막대 길이는 정족수 3,164명 대비 비율이에요.</p>
+</section>
+
+<style>
+.home{display:flex;align-items:center;justify-content:center;min-height:52px;margin-top:16px;border-radius:14px;background:var(--sky);color:var(--bg);font-size:17px;font-weight:800;text-decoration:none}
+footer{margin-top:22px;text-align:center;font-size:14px;color:var(--soft);word-break:keep-all}
+footer a{color:var(--sky)}
+</style>
+<a class="home" href="../">학생총회 안내 페이지로</a>
+<footer>정족수: 회원 3,164명 이상 출석 (총학생회 공고)<br>인원 출처: <a href="https://namu.wiki/w/2026%EB%85%84%20%EB%B6%80%EC%82%B0%EB%8C%80%ED%95%99%EA%B5%90%20%ED%95%99%EC%83%9D%EC%B4%9D%ED%9A%8C" target="_blank" rel="noopener">나무위키 「2026년 부산대학교 학생총회」</a> 인원 추이</footer>
+</main>
+</body>
+</html>
