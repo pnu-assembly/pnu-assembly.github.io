@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>부산대학교 학생총회 정족수 집계</title>
-<meta name="claude:search" content="학생총회 개의 정족수 대비 출석 인원을 가로 막대와 시각별 인원 추이 막대로 보여 주는 모바일 집계 현황 페이지. 달성률과 남은 인원, 생중계 링크가 있다. 정족수 현황판.">
+<meta name="claude:search" content="학생총회 개의 정족수 대비 출석 인원을 가로 막대와 시각별 인원·비율 목록, 추이 선 그래프로 보여 주는 모바일 집계 현황 페이지. 달성률과 남은 인원, 생중계 링크가 있다. 정족수 현황판.">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css">
 <style>
 :root,:root[data-theme]{color-scheme:dark;--bg:#02133f;--ink:#fff;--soft:#c6d3ea;--card:#0a2257;--line:#1d3672;--sky:#b7d1e4;--hi:#ffd166}
@@ -69,18 +69,36 @@ header h1{margin:4px 0 0;font-size:32px;line-height:1.15;font-weight:800;letter-
 
 <style>
 .trend ul{margin:0;padding:0;list-style:none}
-.trend li{display:grid;grid-template-columns:48px minmax(0,1fr) 64px;align-items:center;gap:10px;padding:7px 0;font-size:15px}
+.trend li{display:grid;grid-template-columns:42px minmax(0,1fr) 46px 58px;align-items:center;gap:8px;padding:7px 0;font-size:15px;font-variant-numeric:tabular-nums}
 .trend .t{font-weight:700;color:var(--soft)}
 .trend .bar{height:14px;border-radius:99px;background:rgba(255,255,255,.1);overflow:hidden}
 .trend .bar i{display:block;height:100%;border-radius:99px;background:var(--sky)}
 .trend li:last-child .bar i{background:var(--hi)}
 .trend b{text-align:right;font-weight:800}
+.trend em{text-align:right;font-style:normal;font-size:14px;font-weight:700;color:var(--soft)}
 .trend .cap{margin:10px 0 0;font-size:13px;color:var(--soft)}
 </style>
 <section class="card trend" aria-label="시각별 출석 인원">
   <h2>시각별 출석 인원</h2>
-  <ul><li><span class="t">18:20</span><span class="bar"><i style="width:7.11%"></i></span><b>225</b></li><li><span class="t">18:30</span><span class="bar"><i style="width:14.06%"></i></span><b>445</b></li><li><span class="t">18:40</span><span class="bar"><i style="width:20.07%"></i></span><b>635</b></li><li><span class="t">18:55</span><span class="bar"><i style="width:25.51%"></i></span><b>807</b></li><li><span class="t">19:00</span><span class="bar"><i style="width:25.98%"></i></span><b>822</b></li><li><span class="t">19:10</span><span class="bar"><i style="width:27.50%"></i></span><b>870</b></li><li><span class="t">19:20</span><span class="bar"><i style="width:31.92%"></i></span><b>1,010</b></li><li><span class="t">19:30</span><span class="bar"><i style="width:38.65%"></i></span><b>1,223</b></li><li><span class="t">19:50</span><span class="bar"><i style="width:41.37%"></i></span><b>1,309</b></li><li><span class="t">20:00</span><span class="bar"><i style="width:44.66%"></i></span><b>1,413</b></li><li><span class="t">20:30</span><span class="bar"><i style="width:51.04%"></i></span><b>1,615</b></li><li><span class="t">20:45</span><span class="bar"><i style="width:56.19%"></i></span><b>1,778</b></li><li><span class="t">21:00</span><span class="bar"><i style="width:57.90%"></i></span><b>1,832</b></li><li><span class="t">21:24</span><span class="bar"><i style="width:63.02%"></i></span><b>1,994</b></li><li><span class="t">21:26</span><span class="bar"><i style="width:63.34%"></i></span><b>2,004</b></li><li><span class="t">21:54</span><span class="bar"><i style="width:68.14%"></i></span><b>2,156</b></li><li><span class="t">21:57</span><span class="bar"><i style="width:70.23%"></i></span><b>2,222</b></li><li><span class="t">22:06</span><span class="bar"><i style="width:72.85%"></i></span><b>2,305</b></li><li><span class="t">22:15</span><span class="bar"><i style="width:79.11%"></i></span><b>2,503</b></li><li><span class="t">22:21</span><span class="bar"><i style="width:80.78%"></i></span><b>2,556</b></li><li><span class="t">22:28</span><span class="bar"><i style="width:82.55%"></i></span><b>2,612</b></li><li><span class="t">22:46</span><span class="bar"><i style="width:89.76%"></i></span><b>2,840</b></li><li><span class="t">22:49</span><span class="bar"><i style="width:93.24%"></i></span><b>2,950</b></li><li><span class="t">22:54</span><span class="bar"><i style="width:95.51%"></i></span><b>3,022</b></li><li><span class="t">22:56</span><span class="bar"><i style="width:99.78%"></i></span><b>3,157</b></li><li><span class="t">23:02</span><span class="bar"><i style="width:100.00%"></i></span><b>3,274</b></li><li><span class="t">23:10</span><span class="bar"><i style="width:100.00%"></i></span><b>3,395</b></li><li><span class="t">23:11</span><span class="bar"><i style="width:100.00%"></i></span><b>3,400</b></li><li><span class="t">23:19</span><span class="bar"><i style="width:100.00%"></i></span><b>3,510</b></li><li><span class="t">23:20</span><span class="bar"><i style="width:100.00%"></i></span><b>3,577</b></li><li><span class="t">23:23</span><span class="bar"><i style="width:100.00%"></i></span><b>3,708</b></li><li><span class="t">23:27</span><span class="bar"><i style="width:100.00%"></i></span><b>3,825</b></li><li><span class="t">23:30</span><span class="bar"><i style="width:100.00%"></i></span><b>3,837</b></li><li><span class="t">23:31</span><span class="bar"><i style="width:100.00%"></i></span><b>3,861</b></li><li><span class="t">23:38</span><span class="bar"><i style="width:100.00%"></i></span><b>3,885</b></li><li><span class="t">23:59</span><span class="bar"><i style="width:100.00%"></i></span><b>3,928</b></li><li><span class="t">최고</span><span class="bar"><i style="width:100.00%"></i></span><b>4,500</b></li></ul>
-  <p class="cap">막대 길이는 정족수 3,164명 대비 비율이에요.</p>
+  <ul><li><span class="t">18:20</span><span class="bar"><i style="width:7.11%"></i></span><b>225</b><em>7.1%</em></li><li><span class="t">18:30</span><span class="bar"><i style="width:14.06%"></i></span><b>445</b><em>14.1%</em></li><li><span class="t">18:40</span><span class="bar"><i style="width:20.07%"></i></span><b>635</b><em>20.1%</em></li><li><span class="t">18:55</span><span class="bar"><i style="width:25.51%"></i></span><b>807</b><em>25.5%</em></li><li><span class="t">19:00</span><span class="bar"><i style="width:25.98%"></i></span><b>822</b><em>26.0%</em></li><li><span class="t">19:10</span><span class="bar"><i style="width:27.50%"></i></span><b>870</b><em>27.5%</em></li><li><span class="t">19:20</span><span class="bar"><i style="width:31.92%"></i></span><b>1,010</b><em>31.9%</em></li><li><span class="t">19:30</span><span class="bar"><i style="width:38.65%"></i></span><b>1,223</b><em>38.7%</em></li><li><span class="t">19:50</span><span class="bar"><i style="width:41.37%"></i></span><b>1,309</b><em>41.4%</em></li><li><span class="t">20:00</span><span class="bar"><i style="width:44.66%"></i></span><b>1,413</b><em>44.7%</em></li><li><span class="t">20:30</span><span class="bar"><i style="width:51.04%"></i></span><b>1,615</b><em>51.0%</em></li><li><span class="t">20:45</span><span class="bar"><i style="width:56.19%"></i></span><b>1,778</b><em>56.2%</em></li><li><span class="t">21:00</span><span class="bar"><i style="width:57.90%"></i></span><b>1,832</b><em>57.9%</em></li><li><span class="t">21:24</span><span class="bar"><i style="width:63.02%"></i></span><b>1,994</b><em>63.0%</em></li><li><span class="t">21:26</span><span class="bar"><i style="width:63.34%"></i></span><b>2,004</b><em>63.3%</em></li><li><span class="t">21:54</span><span class="bar"><i style="width:68.14%"></i></span><b>2,156</b><em>68.1%</em></li><li><span class="t">21:57</span><span class="bar"><i style="width:70.23%"></i></span><b>2,222</b><em>70.2%</em></li><li><span class="t">22:06</span><span class="bar"><i style="width:72.85%"></i></span><b>2,305</b><em>72.9%</em></li><li><span class="t">22:15</span><span class="bar"><i style="width:79.11%"></i></span><b>2,503</b><em>79.1%</em></li><li><span class="t">22:21</span><span class="bar"><i style="width:80.78%"></i></span><b>2,556</b><em>80.8%</em></li><li><span class="t">22:28</span><span class="bar"><i style="width:82.55%"></i></span><b>2,612</b><em>82.6%</em></li><li><span class="t">22:46</span><span class="bar"><i style="width:89.76%"></i></span><b>2,840</b><em>89.8%</em></li><li><span class="t">22:49</span><span class="bar"><i style="width:93.24%"></i></span><b>2,950</b><em>93.2%</em></li><li><span class="t">22:54</span><span class="bar"><i style="width:95.51%"></i></span><b>3,022</b><em>95.5%</em></li><li><span class="t">22:56</span><span class="bar"><i style="width:99.78%"></i></span><b>3,157</b><em>99.8%</em></li><li><span class="t">23:02</span><span class="bar"><i style="width:100.00%"></i></span><b>3,274</b><em>103.5%</em></li><li><span class="t">23:10</span><span class="bar"><i style="width:100.00%"></i></span><b>3,395</b><em>107.3%</em></li><li><span class="t">23:11</span><span class="bar"><i style="width:100.00%"></i></span><b>3,400</b><em>107.5%</em></li><li><span class="t">23:19</span><span class="bar"><i style="width:100.00%"></i></span><b>3,510</b><em>110.9%</em></li><li><span class="t">23:20</span><span class="bar"><i style="width:100.00%"></i></span><b>3,577</b><em>113.1%</em></li><li><span class="t">23:23</span><span class="bar"><i style="width:100.00%"></i></span><b>3,708</b><em>117.2%</em></li><li><span class="t">23:27</span><span class="bar"><i style="width:100.00%"></i></span><b>3,825</b><em>120.9%</em></li><li><span class="t">23:30</span><span class="bar"><i style="width:100.00%"></i></span><b>3,837</b><em>121.3%</em></li><li><span class="t">23:31</span><span class="bar"><i style="width:100.00%"></i></span><b>3,861</b><em>122.0%</em></li><li><span class="t">23:38</span><span class="bar"><i style="width:100.00%"></i></span><b>3,885</b><em>122.8%</em></li><li><span class="t">23:59</span><span class="bar"><i style="width:100.00%"></i></span><b>3,928</b><em>124.1%</em></li><li><span class="t">최고</span><span class="bar"><i style="width:100.00%"></i></span><b>4,500</b><em>142.2%</em></li></ul>
+  <p class="cap">%는 정족수 3,164명 대비 비율이에요. 100%를 넘으면 막대는 가득 찬 상태로 보여요.</p>
+</section>
+
+<style>
+.line .plot{position:relative;touch-action:pan-y}
+.line svg{display:block;width:100%;height:270px;overflow:visible}
+.line svg:focus-visible{outline:2px solid var(--sky);outline-offset:4px;border-radius:8px}
+.line text{font:600 12px Pretendard,-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;fill:var(--soft)}
+.line text.strong{font-size:13px;font-weight:800;fill:var(--ink)}
+.line .tip{position:absolute;top:0;left:0;padding:6px 10px;border-radius:10px;background:var(--ink);color:var(--bg);font-size:13px;font-weight:700;line-height:1.4;white-space:nowrap;pointer-events:none}
+.line .tip b{display:block;font-size:15px;font-weight:800}
+.line .tip[hidden]{display:none}
+.line .cap{margin:12px 0 0;font-size:13px;color:var(--soft);word-break:keep-all}
+</style>
+<section class="card line" aria-label="출석 인원 추이 그래프">
+  <h2>출석 인원 추이</h2>
+  <div class="plot"><svg id="chart" role="img" tabindex="0" aria-label="12월 21일 18시 20분 225명에서 23시 59분 3,928명까지 늘어난 출석 인원 선 그래프. 23시 2분 집계에서 정족수 3,164명을 넘었다."></svg><div class="tip" id="tip" hidden></div></div>
+  <p class="cap">그래프를 누르면 시각별 인원이 보여요. 최고 기록 4,500명은 집계 시각이 확인되지 않아 그래프에 넣지 않았어요.</p>
 </section>
 
 <style>
@@ -89,5 +107,51 @@ footer a{color:var(--sky)}
 </style>
 <footer>정족수: 회원 3,164명 이상 출석 (총학생회 공고)<br>인원 출처: <a href="https://namu.wiki/w/2026%EB%85%84%20%EB%B6%80%EC%82%B0%EB%8C%80%ED%95%99%EA%B5%90%20%ED%95%99%EC%83%9D%EC%B4%9D%ED%9A%8C" target="_blank" rel="noopener">나무위키 「2026년 부산대학교 학생총회」</a> 인원 추이</footer>
 </main>
+
+<script>
+{
+  // 위의 시각별 목록을 그대로 읽어 그린다 (목록에 줄을 더하면 그래프도 따라간다)
+  const Q=3164,svg=document.getElementById('chart'),tip=document.getElementById('tip');
+  const data=[...document.querySelectorAll('.trend li')].map(li=>{
+    const t=li.querySelector('.t').textContent,m=/^(\d+):(\d+)$/.exec(t);
+    return m&&{t,x:m[1]*60+ +m[2],n:+li.querySelector('b').textContent.replace(/,/g,'')};
+  }).filter(Boolean);
+  const X0=18*60,X1=24*60,Y1=4000,H=270,L=40,R=16,T=24,B=26;
+  const f=n=>n.toLocaleString('en-US');
+  let x,y,cur=-1;
+  const draw=()=>{
+    const W=svg.clientWidth;if(!W)return;
+    x=v=>L+(v-X0)/(X1-X0)*(W-L-R);y=v=>H-B-v/Y1*(H-T-B);
+    let h='';
+    for(let v=0;v<=Y1;v+=1000)h+=`<line x1="${L}" x2="${W-R}" y1="${y(v)}" y2="${y(v)}" stroke="#1d3672"/><text x="${L-8}" y="${y(v)+4}" text-anchor="end">${f(v)}</text>`;
+    for(let m=X0;m<=X1;m+=60)h+=`<text x="${x(m)}" y="${H-6}" text-anchor="middle">${m/60}시</text>`;
+    h+=`<line x1="${L}" x2="${W-R}" y1="${y(Q)}" y2="${y(Q)}" stroke="#ffd166" stroke-width="1.5" stroke-dasharray="5 4"/><text class="strong" x="${L+6}" y="${y(Q)-8}">정족수 ${f(Q)}명</text>`;
+    h+=`<polyline fill="none" stroke="#b7d1e4" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" points="${data.map(d=>x(d.x)+','+y(d.n)).join(' ')}"/>`;
+    const e=data[data.length-1];
+    h+=`<circle cx="${x(e.x)}" cy="${y(e.n)}" r="5" fill="#b7d1e4" stroke="#0a2257" stroke-width="2"/><text class="strong" id="end" x="${W-4}" y="${y(e.n)-12}" text-anchor="end">${e.t} ${f(e.n)}명</text>`;
+    h+=`<g id="cross" visibility="hidden"><line y1="${T}" y2="${H-B}" stroke="#fff" stroke-opacity=".6"/><circle r="6" fill="#fff" stroke="#0a2257" stroke-width="2"/></g>`;
+    svg.innerHTML=h;if(cur>=0)show(cur);
+  };
+  const show=i=>{
+    cur=i;const d=data[i],g=svg.querySelector('#cross'),px=x(d.x),py=y(d.n);
+    g.setAttribute('visibility','visible');
+    g.firstChild.setAttribute('x1',px);g.firstChild.setAttribute('x2',px);
+    g.lastChild.setAttribute('cx',px);g.lastChild.setAttribute('cy',py);
+    tip.innerHTML=`<b>${f(d.n)}명</b>${d.t} · ${(d.n/Q*100).toFixed(1)}%`;tip.hidden=false;
+    const w=tip.offsetWidth,left=px-w-12>=L?px-w-12:px+12;
+    tip.style.transform=`translate(${left}px,${Math.max(py-62,T)}px)`;
+  };
+  const hide=()=>{cur=-1;tip.hidden=true;svg.querySelector('#cross')?.setAttribute('visibility','hidden')};
+  const at=e=>{const p=e.clientX-svg.getBoundingClientRect().left;let b=0;data.forEach((d,i)=>{if(Math.abs(x(d.x)-p)<Math.abs(x(data[b].x)-p))b=i});show(b)};
+  svg.addEventListener('pointerdown',at);svg.addEventListener('pointermove',at);
+  svg.addEventListener('pointerleave',e=>{if(e.pointerType==='mouse')hide()});
+  svg.addEventListener('blur',hide);
+  svg.addEventListener('keydown',e=>{
+    const k={ArrowLeft:-1,ArrowRight:1}[e.key];if(!k)return;e.preventDefault();
+    show(cur<0?data.length-1:Math.min(Math.max(cur+k,0),data.length-1));
+  });
+  const ro=new ResizeObserver(draw);ro.observe(svg);
+}
+</script>
 </body>
 </html>
