@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>부산대학교 학생총회 안내</title>
-<meta name="claude:search" content="학생총회 소집 요건 충족 후 개최 일정과 장소, 안건, 유의사항을 알리는 모바일 안내 페이지. 개회까지 남은 시간을 카운트다운으로 보여 주고 당일 날씨 예보와 준비물 목록을 싣고 개의에 필요한 출석 인원을 크게 표시한다. 행사 공지 페이지.">
+<meta name="claude:search" content="학생총회 소집 요건 충족 후 개최 일정과 장소, 안건, 유의사항을 알리는 모바일 안내 페이지. 폐회 결과와 안건별 찬성·반대·기권 표수를 보여 주고 당일 날씨 예보와 준비물 목록을 싣고 개의에 필요한 출석 인원을 크게 표시한다. 행사 공지 페이지.">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css">
 <style>
 :root,:root[data-theme]{color-scheme:dark;--bg:#02133f;--ink:#fff;--soft:#c6d3ea;--card:#0a2257;--line:#1d3672;--navy:#02133f;--sky:#b7d1e4;--hi:#b7d1e4;--ok:#8fe0b3;--okbg:rgba(111,211,160,.16)}
@@ -29,7 +29,7 @@ header h1{margin:4px 0 0;font-size:32px;line-height:1.15;font-weight:800;letter-
 <header>
   <p>대법원장 탄핵소추안 가결 규탄</p>
   <h1>부산대학교 민족효원 학생총회</h1>
-  <span class="ok"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8.5l3.2 3L13 4.5"/></svg>소집 요건 충족 · 개최 예정</span>
+  <span class="ok"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8.5l3.2 3L13 4.5"/></svg>폐회 · 안건 2건 모두 가결</span>
 </header>
 
 <style>
@@ -41,10 +41,11 @@ header h1{margin:4px 0 0;font-size:32px;line-height:1.15;font-weight:800;letter-
 .live b{display:block;font-size:19px;font-weight:800;line-height:1.3}
 .live span{font-size:14px;font-weight:600;opacity:.9}
 .live svg{flex:none;width:22px;height:22px}
+.live .play{width:26px;height:26px}
 </style>
 <a class="live" href="https://www.youtube.com/live/gAjn5LM64sk" target="_blank" rel="noopener">
-  <i class="dot" aria-hidden="true"></i>
-  <div><b>채널PNU 라이브 보기</b><span>학생총회 생중계 · 유튜브</span></div>
+  <svg class="play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>
+  <div><b>채널PNU 생중계 다시보기</b><span>학생총회 영상 · 유튜브</span></div>
   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
 </a>
 
@@ -56,12 +57,57 @@ header h1{margin:4px 0 0;font-size:32px;line-height:1.15;font-weight:800;letter-
 .count .when{margin:16px 0 0;padding-top:16px;border-top:1px solid rgba(255,255,255,.25);font-size:17px;font-weight:700}
 .count .where{margin:4px 0 0;font-size:16px;font-weight:700;color:#fff}
 </style>
-<section class="count" aria-label="개회까지 남은 시간">
-  <small id="cLabel">개회까지</small>
-  <b id="cDay">D-2</b>
-  <div class="left" id="cLeft">12월 21일(월) 18:00 개회</div>
-  <p class="when">2026년 12월 21일(월) 18:00~</p>
+<section class="count" aria-label="학생총회 결과">
+  <small>학생총회</small>
+  <b>폐회</b>
+  <div class="left">안건 2건 모두 가결</div>
+  <p class="when">12월 21일(월) 18:00 ~ 22일(화) 새벽</p>
   <p class="where">시월광장 넉넉한 터</p>
+</section>
+
+<style>
+.res h2{margin:0 0 4px}
+.res .item{padding:16px 0;border-top:1px solid var(--line)}
+.res .item:first-of-type{border-top:0;padding-top:8px}
+.res .head{display:flex;align-items:flex-start;gap:10px}
+.res .no{flex:none;width:24px;height:24px;border-radius:50%;background:var(--sky);color:var(--navy);font-size:13px;font-weight:800;display:grid;place-items:center;margin-top:1px}
+.res .title{flex:1;margin:0;font-size:15px;font-weight:700;line-height:1.45;word-break:keep-all}
+.res .pass{flex:none;padding:3px 10px;border-radius:99px;background:var(--okbg);color:var(--ok);font-size:14px;font-weight:800}
+.res .stack{display:flex;height:14px;margin:14px 0 10px;border-radius:99px;overflow:hidden;background:rgba(255,255,255,.1)}
+.res .stack i{display:block;height:100%}
+.res .y{background:var(--sky)}.res .n{background:#ff8a80}.res .a{background:#9aa6bd}
+.res dl{margin:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;text-align:center}
+.res dl div{padding:8px 4px;border-radius:12px;background:rgba(255,255,255,.06)}
+.res dt{font-size:13px;font-weight:700;color:var(--soft)}
+.res dt::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:5px;vertical-align:1px}
+.res .dy::before{background:var(--sky)}.res .dn::before{background:#ff8a80}.res .da::before{background:#9aa6bd}
+.res dd{margin:2px 0 0;font-size:18px;font-weight:800}
+.res .tot{margin:8px 0 0;font-size:13px;color:var(--soft);text-align:right}
+.res .src{margin:6px 0 0;font-size:13px;color:var(--soft);word-break:keep-all}
+</style>
+<section class="card res" aria-label="안건별 표결 결과">
+  <h2>안건별 표결 결과</h2>
+  <div class="item">
+    <div class="head"><span class="no">1</span><p class="title">대법원장 탄핵소추안 가결에 대한 규탄 결의에 관한 건</p><span class="pass">가결</span></div>
+    <div class="stack" aria-hidden="true"><i class="y" style="width:98.81%"></i><i class="n" style="width:0.40%"></i><i class="a" style="width:0.79%"></i></div>
+    <dl>
+      <div><dt class="dy">찬성</dt><dd>3,487</dd></div>
+      <div><dt class="dn">반대</dt><dd>14</dd></div>
+      <div><dt class="da">기권</dt><dd>28</dd></div>
+    </dl>
+    <p class="tot">총 3,529표 · 찬성률 98.8%</p>
+  </div>
+  <div class="item">
+    <div class="head"><span class="no">2</span><p class="title">안건 1 의결 결과에 따른 후속 대응 일체 중앙운영위원회 위임에 관한 건</p><span class="pass">가결</span></div>
+    <div class="stack" aria-hidden="true"><i class="y" style="width:98.11%"></i><i class="n" style="width:0.47%"></i><i class="a" style="width:1.43%"></i></div>
+    <dl>
+      <div><dt class="dy">찬성</dt><dd>3,368</dd></div>
+      <div><dt class="dn">반대</dt><dd>16</dd></div>
+      <div><dt class="da">기권</dt><dd>49</dd></div>
+    </dl>
+    <p class="tot">총 3,433표 · 찬성률 98.1%</p>
+  </div>
+  <p class="src">출처: 언론 보도(뉴스1·SBS 등) 기준</p>
 </section>
 
 
@@ -195,20 +241,6 @@ footer{margin-top:24px;text-align:center;font-size:14px;color:var(--soft)}
 </main>
 
 <script>
-{
-  const T=Date.UTC(2026,11,21,9,0,0); // 2026-12-21 18:00 KST
-  const lab=document.getElementById('cLabel'),day=document.getElementById('cDay'),left=document.getElementById('cLeft');
-  const kst=n=>Math.floor((n+9*36e5)/864e5);
-  const tick=()=>{
-    const now=Date.now(),d=T-now;
-    if(d<=0){lab.textContent='학생총회';day.textContent='개회';left.textContent='12월 21일(월) 18:00부터 진행';return}
-    const dd=Math.floor(d/864e5),h=Math.floor(d%864e5/36e5),m=Math.floor(d%36e5/6e4);
-    const dn=kst(T)-kst(now);
-    day.textContent=dn>0?'D-'+dn:'D-DAY';
-    left.textContent=(dd?dd+'일 ':'')+h+'시간 '+m+'분 남음';
-  };
-  tick();setInterval(tick,30000);
-}
 {
   const sp=document.querySelector('.agenda .one span');
   const fit=()=>{
